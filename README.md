@@ -4,4 +4,4 @@ Deutschsprachige Benutzerhilfe für die geplante erste öffentliche Version. Die
 
 Die [Benutzerhilfe](index.html) umfasst erste Schritte, Kalender, Konfiguration, Mitteilungen, E-Mail-Einrichtung und Erfassungsautomationen.
 
-Supportkontakt und Datenschutzerklärung werden vor der App-Veröffentlichung ergänzt. Die Website benötigt keine eigene Domain und enthält keine App-Quelltexte, Testprotokolle oder Zugangsdaten.
+Support und Datenschutzanfragen: intervall.manager.support@gmail.com. Die vollständige Datenschutzerklärung folgt vor der App-Veröffentlichung. Die Website benötigt keine eigene Domain und enthält keine App-Quelltexte, Testprotokolle oder Zugangsdaten.
